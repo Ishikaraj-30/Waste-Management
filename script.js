@@ -1,0 +1,37 @@
+let currentWasteIndex = 0;
+const wasteItems = [
+    { src: 'o1.jpeg', type: 'organic' },
+    { src: 'g5.jpeg', type: 'general' },
+    { src: 'r1.jpeg', type: 'recyclable' },
+    { src: 'o2.jpeg', type: 'organic' },
+    { src: 'r2.jpeg', type: 'recyclable' },
+    { src: 'h1.jpeg', type: 'hazardous' },
+    { src: 'g5.jpeg', type: 'general' },
+    { src: 'h2.jpeg', type: 'hazardous' },
+    { src: 'o3.jpeg', type: 'organic' },
+    { src: 'r3.jpeg', type: 'recyclable' },
+    { src: 'h3.jpeg', type: 'hazardous' },
+    { src: 'g5.jpeg', type: 'general' },
+    { src: 'r4.jpeg', type: 'recyclable' },
+    { src: 'h4.jpeg', type: 'hazardous' },
+    { src: 'o4.jpeg', type: 'organic' },
+    { src: 'h5.jpeg', type: 'hazardous' },
+    { src: 'r5.jpeg', type: 'recyclable' },
+    { src: 'g5.jpeg', type: 'general' },
+    { src: 'o5.jpeg', type: 'organic' },
+    { src: 'h6.jpeg', type: 'hazardous' },
+    { src: 'g5.jpeg', type: 'general' },
+    { src: 'r6.jpeg', type: 'recyclable' },
+    { src: 'o6.jpeg', type: 'organic' }
+];
+
+function checkAnswer(selectedType) {
+    const currentWaste = wasteItems[currentWasteIndex];
+    if (selectedType === currentWaste.type) {
+        alert('Correct!');
+        currentWasteIndex = (currentWasteIndex + 1) % wasteItems.length;
+        document.getElementById('wasteImage').src = wasteItems[currentWasteIndex].src;
+    } else {
+        alert('Wrong! Try again.');
+    }
+}

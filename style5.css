@@ -1,0 +1,141 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 600px;
+}
+
+.welcome-container, .start-container, .teaching-container, .game-container, .result-container {
+    display: none;
+    text-align: center;
+}
+
+.welcome-container {
+    display: block;
+}
+
+#startButton, .nextButton, #proceedButton, #skipButton {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+#startButton:hover, .nextButton:hover, #proceedButton:hover, #skipButton:hover {
+    background-color: #45a049;
+}
+
+.text-container {
+    margin-bottom: 20px;
+}
+
+.image-container img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.disposal-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.disposal-button:hover {
+    background-color: #45a049;
+}
+
+.feedback-container {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.lesson {
+    margin-bottom: 20px;
+}
+
+.lesson-image {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 10px 0;
+}
+
+.progress-indicator {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.side-image {
+    width: 100px; /* Adjust the width as needed */
+    height: auto;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.side-image:first-of-type {
+    left: 10px;
+}
+
+.side-image:last-of-type {
+    right: 10px;
+}
+
+.welcome-container {
+    display: block;
+    position: relative; /* Ensure relative positioning for absolute elements */
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px; /* Adjust margin as needed */
+}
+.lesson {
+    margin-bottom: 20px;
+    padding: 20px;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.lesson1 {
+    background: url('background1.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+.lesson2 {
+    background: url('background2.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* Other styles remain the same */
+

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Disposal Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="welcomeContainer" class="welcome-container container">
+        <audio id="welcomeAudio" src="welcome.mp3" preload="auto"></audio>
+        <h1 id="welcomeText">Hi! Welcome to the Clean-Up Hero!</h1>
+        <button id="skipButton">Skip</button>
+    </div>
+    
+    </div>
+
+    <div id="startContainer" class="start-container container">
+        <button id="startButton">Start the lesson</button>
+    </div>
+
+    <div id="teachingContainer" class="teaching-container container">
+        <h1>Learn About Waste Disposal</h1>
+        <div class="progress-indicator" id="progressIndicator">Lesson 1 of 4</div>
+
+        <div id="lesson1" class="lesson" style="background: url('pic1.jpeg') no-repeat center center; background-size: cover; color: white;">
+            <audio id="lesson1Audio" src="recyclable.mp3" preload="auto"></audio>
+            <h2>Recyclable Waste</h2>
+            <img src="a4.jpeg" alt="Recyclable Waste" class="lesson-image">
+            <p>Recyclable waste includes items that can be processed and used again. Examples include paper, plastic, glass, and metals.</p>
+            <button class="nextButton" onclick="showLesson('lesson2', 2)">Next</button>
+        </div>
+
+        <div id="lesson2" class="lesson" style="display: none; background: url('pic2.jpeg') no-repeat center center; background-size: cover; color: white">
+            <audio id="lesson2Audio" src="organic.mp3" preload="auto"></audio>
+            <h2>Organic Waste</h2>
+            <img src="a3.jpeg" alt="Organic Waste" class="lesson-image">
+            <p>Organic waste includes food scraps, yard waste, and other biodegradable materials. These can be composted to create nutrient-rich soil.</p>
+            <button class="nextButton" onclick="showLesson('lesson3', 3)">Next</button>
+        </div>
+
+        <div id="lesson3" class="lesson" style="display: none; background: url('pic3.jpeg') no-repeat center center; background-size: cover; color: white;">
+            <audio id="lesson3Audio" src="hazardous.mp3" preload="auto"></audio>
+            <h2>Hazardous Waste</h2>
+            <img src="a2.jpeg" alt="Hazardous Waste" class="lesson-image">
+            <p>Hazardous waste includes items that are dangerous or toxic, such as batteries, chemicals, and medical waste. These need special handling and disposal.</p>
+            <button class="nextButton" onclick="showLesson('lesson4', 4)">Next</button>
+        </div>
+        
+
+        <div id="lesson4" class="lesson" style="display: none; background: url('pic5.jpeg') no-repeat center center; background-size: cover; color: white;">
+            <audio id="lesson4Audio" src="general.mp3" preload="auto"></audio>
+            <h2>General Waste</h2>
+            <img src="a1.jpeg" alt="General Waste" class="lesson-image">
+            <p>General waste includes items that cannot be recycled, composted, or are not hazardous. These typically end up in landfills.</p>
+            <button class="skipButton" onclick="skipAudio('lesson4Audio')">Skip</button>
+            <button id="proceedButton">Proceed to Game</button>
+        </div>
+    </div>
+
+    <div id="gameContainer" class="game-container container"style="display: none; background: url('pic6.jpeg') no-repeat center center; background-size: cover";>
+        <div class="text-container">
+            <h1>Choose the correct type of waste</h1>
+        </div>
+        <div class="image-container">
+            <img id="wasteImage" src="o1.jpeg" alt="Waste">
+        </div>
+        <div class="buttons-container">
+            <button class="disposal-button" onclick="checkAnswer('recyclable')">Recyclable</button>
+            <button class="disposal-button" onclick="checkAnswer('organic')">Organic</button>
+            <button class="disposal-button" onclick="checkAnswer('hazardous')">Hazardous</button>
+            <button class="disposal-button" onclick="checkAnswer('general')">General</button>
+        </div>
+        <div class="feedback-container" id="feedback"></div>
+    </div>
+
+    <div id="resultContainer" class="result-container container">
+        <h1>Game Over</h1>
+        <p id="resultText">You got X correct answers on the first attempt!</p>
+        <p id="totalCorrectAnswers"></p>
+    </div>
+
+    <audio id="clapAudio" src="clap.mp3" preload="auto"></audio>
+    <audio id="loseAudio" src="lose.mp3" preload="auto"></audio>
+
+    <script src="script5.js"></script>
+</body>
+</html>
+
